@@ -1,0 +1,6 @@
+{
+  "name": "কম্পিউটার প্রশিক্ষণ কেন্দ্র - Computer Training Center",
+  "description": "প্রশিক্ষক ও প্রশিক্ষণার্থীদের জন্য স্মার্ট কম্পিউটার প্রশিক্ষণ কেন্দ্র ম্যানেজমেন্ট সিস্টেম (টাইপিং টেস্ট, অ্যাসাইনমেন্ট, মেসেজিং, লিডারবোর্ড ও নোটিশ বোর্ড)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
